@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mxkissnr/gaggiuino-local-profiler/main/gaggiuino-local-profiler/logo.svg" alt="Gaggiuino Local Profiler" width="520"/>
+<img src="https://raw.githubusercontent.com/mxkissnr/gaggiuino-local-profiler/main/gaggiuino-local-profiler/logo.svg" alt="Golden Layer Project" width="520"/>
 
 ### Hey, I'm Max. I build Home Assistant tools, mostly around espresso.
 
@@ -21,9 +21,9 @@ And yes, I really like coffee, hence most of the projects below.
 
 ---
 
-## GLP: Gaggiuino Local Profiler
+## GLP: Golden Layer Project
 
-A Home Assistant ecosystem for espresso machines running **Gaggiuino** or **GaggiMate**. Every shot is recorded locally, scored and charted, next to a coffee library, dial-in help, maintenance tracking and an ordering system for the household.
+Formerly Gaggiuino Local Profiler. A Home Assistant ecosystem for espresso machines running **Gaggiuino** or **GaggiMate**. Every shot is recorded locally, scored and charted, next to a coffee library, dial-in help, maintenance tracking and an ordering system for the household.
 
 <div align="center">
 
@@ -44,7 +44,7 @@ A Home Assistant ecosystem for espresso machines running **Gaggiuino** or **Gagg
 
 | Component | What it does | |
 |---|---|---|
-| **[Gaggiuino Local Profiler](https://github.com/mxkissnr/gaggiuino-local-profiler)** | The Home Assistant app: live curves, shot scoring, statistics, coffee library, dial-in, maintenance log, orders | [![Version](https://img.shields.io/github/v/release/mxkissnr/gaggiuino-local-profiler?style=flat-square&color=22c55e&labelColor=0b0b0b&label=)](https://github.com/mxkissnr/gaggiuino-local-profiler/releases) |
+| **[Golden Layer Project](https://github.com/mxkissnr/gaggiuino-local-profiler)** | The Home Assistant app: live curves, shot scoring, statistics, coffee library, dial-in, maintenance log, orders | [![Version](https://img.shields.io/github/v/release/mxkissnr/gaggiuino-local-profiler?style=flat-square&color=22c55e&labelColor=0b0b0b&label=)](https://github.com/mxkissnr/gaggiuino-local-profiler/releases) |
 | **[GLP Integration](https://github.com/mxkissnr/glp-integration)** | Native Home Assistant entities for automations and dashboards. Ships the **Shot Card** (machine status, last shot, warm-up, power) and the **Order Card** (family and roommates order a drink, the barista confirms with an ETA) | [![Version](https://img.shields.io/github/v/release/mxkissnr/glp-integration?style=flat-square&color=22c55e&labelColor=0b0b0b&label=)](https://github.com/mxkissnr/glp-integration/releases) |
 | **[GaggiMate Simulator](https://github.com/mxkissnr/gaggimate-sim)** | Container image of the official GaggiMate desktop simulator, rebuilt for every GaggiMate release, for testing without a machine | |
 
